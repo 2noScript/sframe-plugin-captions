@@ -9,7 +9,7 @@ duration_s: 4
 narration: true
 ---
 
-Use this guide with the Comp authoring skill for captions embedded in a Comp.
+[Use this guide in an SFrame Comp](https://github.com/2noScript/sframe/blob/main/skills/sframe-comp/references/comp-style-guides.md)
 
 ## 1. Intent
 
@@ -49,7 +49,7 @@ Keep the caption baseline stable. Use direct cue changes so the first visible gl
 
 Create a scoped caption element in `index.html`, style it in `style.css`, and select the active cue in `renderFrame({ timeTicks })`. Set cue text through `textContent` and clear it during gaps.
 
-Follow the Comp authoring skill's font guidance before using a custom font file.
+Follow the [Comp font guidance](https://github.com/2noScript/sframe/blob/main/skills/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before using a custom font file.
 
 ## 9. Sound
 

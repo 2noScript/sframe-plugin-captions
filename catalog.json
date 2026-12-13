@@ -8,5 +8,1125 @@
     "technique": [
       "dom"
     ]
+  },
+  "151": {
+    "name": "Word Highlight Captions",
+    "name_vi": "Phụ đề tô sáng từng từ",
+    "description": "Tô sáng từ đang đọc dựa vào timestamp thực của từng từ.",
+    "directory": "temps/captions-highlight",
+    "category": "captions",
+    "technique": [
+      "dom"
+    ]
+  },
+  "152": {
+    "name": "Speaker Captions",
+    "name_vi": "Phụ đề phân vai",
+    "description": "Phụ đề hội thoại kèm tên hoặc vai của người đang nói.",
+    "directory": "temps/captions-speaker",
+    "category": "captions",
+    "technique": [
+      "dom"
+    ]
+  },
+  "153": {
+    "name": "Archive Dateline",
+    "name_vi": "Mốc ngày hồ sơ",
+    "description": "Put the supplied date in a compact stamped strip above the transcript. Tie the strip to scene changes.",
+    "directory": "temps/captions-archive-dateline",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "154": {
+    "name": "Newsprint Ledger",
+    "name_vi": "Phụ đề cột báo",
+    "description": "Use one underlined column and a narrow rule on the reading edge. Keep the voice text flush left.",
+    "directory": "temps/captions-newsprint-ledger",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "155": {
+    "name": "Film Reel Clock",
+    "name_vi": "Mã thời gian phim tư liệu",
+    "description": "Put cue time in MM:SS at the edge of the strip. Use the actual Comp clock.",
+    "directory": "temps/captions-film-reel-clock",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "156": {
+    "name": "Museum Card",
+    "name_vi": "Nhãn hiện vật",
+    "description": "Use an ivory caption card beside the artifact and a small line for the supplied object name.",
+    "directory": "temps/captions-museum-card",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "157": {
+    "name": "Witness on Record",
+    "name_vi": "Lời chứng",
+    "description": "Put the named witness above the transcript and keep the accent stable through the interview.",
+    "directory": "temps/captions-witness-on-record",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "158": {
+    "name": "Map Margin",
+    "name_vi": "Phụ đề sát mép bản đồ",
+    "description": "Attach a fixed caption to the right map margin. Use a small compass tick in the reserved margin.",
+    "directory": "temps/captions-map-margin",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "159": {
+    "name": "Research Footnote",
+    "name_vi": "Chú thích nguồn",
+    "description": "Reserve a separate source label below the cue when an attribution is supplied.",
+    "directory": "temps/captions-research-footnote",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "160": {
+    "name": "Field Log",
+    "name_vi": "Nhật ký hiện trường",
+    "description": "Use a ruled data-card layout. Reveal the optional cue index from the left while keeping speech visible.",
+    "directory": "temps/captions-field-log",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "161": {
+    "name": "Wire Report",
+    "name_vi": "Bản tin đánh máy",
+    "description": "Use a square teleprinter strip with a perforation along its edge.",
+    "directory": "temps/captions-wire-report",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "162": {
+    "name": "Oral History",
+    "name_vi": "Ký ức kể lại",
+    "description": "Use a single margin bracket like a printed interview transcript. Keep the quote legible through quiet holds.",
+    "directory": "temps/captions-oral-history",
+    "category": "captions",
+    "collection": "documentary",
+    "technique": [
+      "dom"
+    ]
+  },
+  "163": {
+    "name": "Midnight Matte",
+    "name_vi": "Phụ đề rạp đêm",
+    "description": "Ground pale textured serif text in a deep fading matte with generous tracking.",
+    "directory": "temps/captions-midnight-matte",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "164": {
+    "name": "Letterbox Line",
+    "name_vi": "Chữ dọc dải đen điện ảnh",
+    "description": "Use a flush bottom movie strip with one full-width top rule. Maintain the existing crop.",
+    "directory": "temps/captions-letterbox-line",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "165": {
+    "name": "Golden Hour Veil",
+    "name_vi": "Màn hoàng hôn",
+    "description": "Use a warm feathered shadow behind the lower-third text, keeping the sunset visible.",
+    "directory": "temps/captions-golden-hour-veil",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "166": {
+    "name": "Blue Hour",
+    "name_vi": "Chữ giờ xanh",
+    "description": "Set a right-aligned pale-blue caption with a small reflection under the panel.",
+    "directory": "temps/captions-blue-hour",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "167": {
+    "name": "Quiet Noir",
+    "name_vi": "Phụ đề noir",
+    "description": "Use large left-aligned white serif lettering with a dark outline and ample negative space.",
+    "directory": "temps/captions-quiet-noir",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "168": {
+    "name": "Epic Small Caps",
+    "name_vi": "Chữ sử thi",
+    "description": "Use two thin brass rules around a broad title-width cue. Preserve all original casing in the transcript.",
+    "directory": "temps/captions-epic-smallcaps",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "169": {
+    "name": "Soft Focus",
+    "name_vi": "Phụ đề nền mờ nhẹ",
+    "description": "Layer a hand-tuned translucent card and modest outline over the footage.",
+    "directory": "temps/captions-soft-focus",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "170": {
+    "name": "Silent Intertitle",
+    "name_vi": "Thẻ chữ phim câm",
+    "description": "Center the text inside a framed card for an intertitle beat. Use short complete phrases.",
+    "directory": "temps/captions-silent-intertitle",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "171": {
+    "name": "Submerged Caption",
+    "name_vi": "Chữ dưới mặt nước",
+    "description": "Use a thin wave-shaped lower trim. Preserve stable text while the trim settles.",
+    "directory": "temps/captions-submerged-caption",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "172": {
+    "name": "Desert Cinema",
+    "name_vi": "Chữ điện ảnh màu cát",
+    "description": "Use a sand-colored narrow strip with a dark terracotta fold at the lead edge.",
+    "directory": "temps/captions-desert-cinema",
+    "category": "captions",
+    "collection": "cinema",
+    "technique": [
+      "dom"
+    ]
+  },
+  "173": {
+    "name": "Margin Annotation",
+    "name_vi": "Ghi chú lề",
+    "description": "Set the cue on the grid margin using a slim blue lead rule.",
+    "directory": "temps/captions-margin-annotation",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "174": {
+    "name": "Museum Serif",
+    "name_vi": "Chữ serif triển lãm",
+    "description": "Use a centered ivory plate with a quiet bottom line and formal serif hierarchy.",
+    "directory": "temps/captions-museum-serif",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "175": {
+    "name": "Redline Edit",
+    "name_vi": "Gạch đỏ biên tập",
+    "description": "Underline only the editorial keyword supplied for each cue. Keep the underline short.",
+    "directory": "temps/captions-redline-edit",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "176": {
+    "name": "Column Break",
+    "name_vi": "Phụ đề theo cột",
+    "description": "Separate primary and secondary language with a rule, in reading order.",
+    "directory": "temps/captions-column-break",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "177": {
+    "name": "Cream Index",
+    "name_vi": "Thẻ mục lục kem",
+    "description": "Use a right-edge index card with a clipped corner. Add a cue number when it helps navigation.",
+    "directory": "temps/captions-cream-index",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "178": {
+    "name": "Ink Drop Cap",
+    "name_vi": "Chữ đầu to màu mực",
+    "description": "Give the first letter a reserved accent tab without changing spelling or reading order.",
+    "directory": "temps/captions-ink-dropcap",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "179": {
+    "name": "Magazine Quote",
+    "name_vi": "Trích dẫn tạp chí",
+    "description": "Use a large quotation mark to frame a complete, attributable line.",
+    "directory": "temps/captions-magazine-quote",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "180": {
+    "name": "Bracket Issue",
+    "name_vi": "Phụ đề trong ngoặc",
+    "description": "Draw square brackets at both ends of a monospaced phrase plate.",
+    "directory": "temps/captions-bracket-issue",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "181": {
+    "name": "Torn Editorial",
+    "name_vi": "Mé giấy xé",
+    "description": "Draw an irregular lower edge while keeping the text aligned on a regular grid.",
+    "directory": "temps/captions-torn-editorial",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "182": {
+    "name": "White Space Spread",
+    "name_vi": "Khối chữ nhiều khoảng thở",
+    "description": "Use two offset rectangular sheets and generous margins for very short lines.",
+    "directory": "temps/captions-white-space-spread",
+    "category": "captions",
+    "collection": "editorial",
+    "technique": [
+      "dom"
+    ]
+  },
+  "183": {
+    "name": "Pop Caption",
+    "name_vi": "Chữ nổi clip ngắn",
+    "description": "Use a single sunny bubble with a hard offset shadow and a brief scale-in.",
+    "directory": "temps/captions-pop-caption",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "184": {
+    "name": "Mint Punch",
+    "name_vi": "Chữ bật màu mint",
+    "description": "Isolate one cue's specified keyword on a mint tag while normal words remain readable.",
+    "directory": "temps/captions-mint-punch",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "185": {
+    "name": "Lilac Callout",
+    "name_vi": "Bong bóng tím nhạt",
+    "description": "Use a speech tail pointing toward the chosen screen side, away from faces.",
+    "directory": "temps/captions-lilac-callout",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "186": {
+    "name": "Creator Sticker",
+    "name_vi": "Sticker chữ",
+    "description": "Use a thick light sticker edge and an offset coral border. Keep rotation below two degrees.",
+    "directory": "temps/captions-creator-sticker",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "187": {
+    "name": "Coral Stack",
+    "name_vi": "Thẻ san hô xếp lớp",
+    "description": "Use a coral plate above a darker paper layer, moving the plates together.",
+    "directory": "temps/captions-coral-stack",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "188": {
+    "name": "Cyan Live",
+    "name_vi": "Phụ đề trực tiếp xanh cyan",
+    "description": "Use an aqua dot as a static style marker. Keep the dot out of the reading order.",
+    "directory": "temps/captions-cyan-live",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "189": {
+    "name": "Chalk Pop",
+    "name_vi": "Chữ phấn nổi",
+    "description": "Use dark-backed cream lettering with a faint pink offset stroke.",
+    "directory": "temps/captions-chalk-pop",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "190": {
+    "name": "Peach Wave",
+    "name_vi": "Phụ đề sóng đào",
+    "description": "Use a peach band with a scalloped lower accent edge. Keep the word baseline level.",
+    "directory": "temps/captions-peach-wave",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "191": {
+    "name": "Violet Ribbon",
+    "name_vi": "Dải chữ tím",
+    "description": "Reveal the violet strip with a directional mask while keeping captions visible the full cue.",
+    "directory": "temps/captions-violet-ribbon",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "192": {
+    "name": "Punchline Card",
+    "name_vi": "Thẻ câu chốt",
+    "description": "Show a compact card at the decisive line. Use a short scale-in only at the cue boundary.",
+    "directory": "temps/captions-punchline-card",
+    "category": "captions",
+    "collection": "social",
+    "technique": [
+      "dom"
+    ]
+  },
+  "193": {
+    "name": "Saffron Token",
+    "name_vi": "Chip từ vàng nghệ",
+    "description": "Fill only the active token with saffron. Reserve padding for every word.",
+    "directory": "temps/captions-saffron-token",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "194": {
+    "name": "Emerald Trail",
+    "name_vi": "Vệt xanh theo lời",
+    "description": "Color words that have completed in pale mint, and use a brighter chip on the current word.",
+    "directory": "temps/captions-emerald-trail",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "195": {
+    "name": "Neon Underline",
+    "name_vi": "Gạch sáng theo từ",
+    "description": "Draw a lavender underline under one token. Leave text sizes and line breaks steady.",
+    "directory": "temps/captions-neon-underline",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "196": {
+    "name": "Ice Outline Word",
+    "name_vi": "Khung băng quanh từ",
+    "description": "Place a blue outline around the current token. Leave the inside transparent.",
+    "directory": "temps/captions-ice-outline-word",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "197": {
+    "name": "Tempo Rail",
+    "name_vi": "Vạch nhịp theo lời",
+    "description": "Fill a continuous rail by cue time and mark the active word independently.",
+    "directory": "temps/captions-tempo-rail",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "198": {
+    "name": "Ink Sweep",
+    "name_vi": "Dải mực theo tiếng",
+    "description": "Fill the current chip left to right from its actual word progress. Use dark text before and during the sweep.",
+    "directory": "temps/captions-ink-sweep",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "199": {
+    "name": "Magenta Isolate",
+    "name_vi": "Từ đang nói màu hồng",
+    "description": "Give the current word a high-contrast magenta tone while neighboring words remain cream.",
+    "directory": "temps/captions-magenta-isolate",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "200": {
+    "name": "Dual Lyric Track",
+    "name_vi": "Lời hát hai dòng",
+    "description": "Highlight timed words in the original line only. Place its supplied translation below the divider.",
+    "directory": "temps/captions-dual-lyric-track",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "201": {
+    "name": "Paper Karaoke",
+    "name_vi": "Karaoke giấy",
+    "description": "Use a flat torn-paper plate with a darker stamped rectangle on the active token.",
+    "directory": "temps/captions-paper-karaoke",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "202": {
+    "name": "Bubble Beat",
+    "name_vi": "Nhịp từ bong bóng",
+    "description": "Use a pill background for the active word with fixed box metrics and no scaling.",
+    "directory": "temps/captions-bubble-beat",
+    "category": "captions",
+    "collection": "word-timed",
+    "technique": [
+      "dom"
+    ]
+  },
+  "203": {
+    "name": "Two Voice Lanes",
+    "name_vi": "Hai cột người nói",
+    "description": "Assign one column to each named speaker and place a compact name above the utterance.",
+    "directory": "temps/captions-two-voice-lanes",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "204": {
+    "name": "Radio Call Sign",
+    "name_vi": "Nhãn thoại radio",
+    "description": "Put the supplied call sign in a grid header. Keep the spoken words visible at once.",
+    "directory": "temps/captions-radio-call-sign",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "205": {
+    "name": "Interview Lower Third",
+    "name_vi": "Bảng tên phỏng vấn",
+    "description": "Align the speaker rail to the interview safe margin with a separate narrow name panel.",
+    "directory": "temps/captions-interview-lower-third",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "206": {
+    "name": "Stage Aside",
+    "name_vi": "Lời thoại sân khấu",
+    "description": "Use a bracket that opens toward center and show the character name in compact serif type.",
+    "directory": "temps/captions-stage-aside",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "207": {
+    "name": "Roundtable Tags",
+    "name_vi": "Nhãn tọa đàm",
+    "description": "Assign stable accent chips by participant and anchor each cue to the same center point.",
+    "directory": "temps/captions-roundtable-tags",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "208": {
+    "name": "Offscreen Pointer",
+    "name_vi": "Chỉ dẫn giọng ngoài khung",
+    "description": "Use a small directional tail only when the speaker direction is known.",
+    "directory": "temps/captions-offscreen-pointer",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "209": {
+    "name": "Court Transcript",
+    "name_vi": "Biên bản đối thoại",
+    "description": "Use a spoken role label above the cue, with a paper transcript rather than a speech balloon.",
+    "directory": "temps/captions-court-transcript",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "210": {
+    "name": "Character Card",
+    "name_vi": "Thẻ thoại nhân vật",
+    "description": "Give each character a reserved accent inside a double-edged card. Keep name and dialogue together.",
+    "directory": "temps/captions-character-card",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "211": {
+    "name": "Talk Show Duo",
+    "name_vi": "Phụ đề đôi talk show",
+    "description": "Keep host and guest styles consistent using distinct label colors and a shared plate silhouette.",
+    "directory": "temps/captions-talk-show-duo",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "212": {
+    "name": "Side Note Dialogue",
+    "name_vi": "Lời đáp ở lề",
+    "description": "Use a compact clipped-corner card on the free side of a split-screen conversation.",
+    "directory": "temps/captions-side-note-dialogue",
+    "category": "captions",
+    "collection": "dialogue",
+    "technique": [
+      "dom"
+    ]
+  },
+  "213": {
+    "name": "Definition Strip",
+    "name_vi": "Dải định nghĩa",
+    "description": "Give the defined term a small colored strip. Keep the explanation in the normal cue.",
+    "directory": "temps/captions-definition-strip",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "214": {
+    "name": "Lab Note",
+    "name_vi": "Ghi chép phòng thí nghiệm",
+    "description": "Use a restrained grid rule, plus an optional real step number when the lesson provides one.",
+    "directory": "temps/captions-lab-note",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "215": {
+    "name": "Formula Caption",
+    "name_vi": "Chữ giải thích công thức",
+    "description": "Put the equation in the reserved top line and the narrated meaning under the rule.",
+    "directory": "temps/captions-formula-caption",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "216": {
+    "name": "Language Gloss",
+    "name_vi": "Chú giải từ vựng",
+    "description": "Use the spoken language above its provided gloss, with different type roles and a divider.",
+    "directory": "temps/captions-language-gloss",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "217": {
+    "name": "Teacher Highlight",
+    "name_vi": "Gạch ý chính",
+    "description": "Underline one term named in the lesson brief instead of simulating word-level alignment.",
+    "directory": "temps/captions-teacher-highlight",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "218": {
+    "name": "Step Marker",
+    "name_vi": "Thẻ từng bước",
+    "description": "Place the actual lesson step in a left tab; update only on authored step boundaries.",
+    "directory": "temps/captions-step-marker",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "219": {
+    "name": "Chalkboard Lesson",
+    "name_vi": "Phụ đề bảng phấn",
+    "description": "Use cream letters with a restrained dark stroke and a chalk-like accent rule.",
+    "directory": "temps/captions-chalkboard-lesson",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "220": {
+    "name": "Annotation Arrow",
+    "name_vi": "Mũi tên chú thích",
+    "description": "Use a fixed pointer only when the brief specifies a pictured concept to identify.",
+    "directory": "temps/captions-annotation-arrow",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "221": {
+    "name": "Quiz Reveal",
+    "name_vi": "Thẻ bật đáp án",
+    "description": "Use a double-bordered card at the moment the answer is spoken, with enough reading time.",
+    "directory": "temps/captions-quiz-reveal",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "222": {
+    "name": "Diagram Key",
+    "name_vi": "Chú thích màu sơ đồ",
+    "description": "Let one accent rail match the diagram key supplied for the cue. Retain a textual term.",
+    "directory": "temps/captions-diagram-key",
+    "category": "captions",
+    "collection": "learning",
+    "technique": [
+      "dom"
+    ]
+  },
+  "223": {
+    "name": "High Contrast White",
+    "name_vi": "Trắng đen tương phản cao",
+    "description": "Use a near-opaque black plate and white letters. Let the graphic remain constant through cuts.",
+    "directory": "temps/captions-high-contrast-white",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "224": {
+    "name": "High Contrast Yellow",
+    "name_vi": "Vàng đen tương phản cao",
+    "description": "Keep a fixed dark reading strip with high-contrast yellow lettering throughout.",
+    "directory": "temps/captions-high-contrast-yellow",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "225": {
+    "name": "Large Print",
+    "name_vi": "Phụ đề chữ lớn",
+    "description": "Use a broad warm white plate with larger type. Break the transcript into shorter natural cues.",
+    "directory": "temps/captions-large-print",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "226": {
+    "name": "Clear Top Band",
+    "name_vi": "Dải phụ đề phía trên",
+    "description": "Use the upper safe area when lower controls or graphics would obscure subtitles.",
+    "directory": "temps/captions-clear-top-band",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "227": {
+    "name": "Low Motion Card",
+    "name_vi": "Thẻ chữ ít chuyển động",
+    "description": "Use two fixed visual layers and immediate cue changes. Keep their offset constant.",
+    "directory": "temps/captions-low-motion-card",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "228": {
+    "name": "Closed Caption Effects",
+    "name_vi": "Phụ đề kèm âm thanh",
+    "description": "Distinguish an authored bracketed sound label from spoken text using a smaller separate line.",
+    "directory": "temps/captions-closed-caption-effects",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "229": {
+    "name": "Described Speaker",
+    "name_vi": "Phụ đề nhận diện giọng",
+    "description": "Reserve space for plain-text speaker identity even when no accent can be seen.",
+    "directory": "temps/captions-described-speaker",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "230": {
+    "name": "Two Language Access",
+    "name_vi": "Phụ đề song ngữ dễ đọc",
+    "description": "Keep the primary and secondary languages separate and readable at equal optical contrast.",
+    "directory": "temps/captions-two-language-access",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "231": {
+    "name": "Busy Footage Stroke",
+    "name_vi": "Viền chữ trên nền bận",
+    "description": "Use a full dark outline and optional modest matte when contrast over the footage varies.",
+    "directory": "temps/captions-busy-footage-stroke",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "232": {
+    "name": "Quiet Gap Caption",
+    "name_vi": "Thẻ phụ đề khoảng lặng",
+    "description": "Show verified descriptions of relevant sound in the cue gaps. Clear the block during actual silence.",
+    "directory": "temps/captions-quiet-gap-caption",
+    "category": "captions",
+    "collection": "accessible",
+    "technique": [
+      "dom"
+    ]
+  },
+  "233": {
+    "name": "VHS Tracking",
+    "name_vi": "Phụ đề băng VHS",
+    "description": "Use small stable tracking ticks around the plate. Keep the letters themselves still.",
+    "directory": "temps/captions-vhs-tracking",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "234": {
+    "name": "Teletext Block",
+    "name_vi": "Chữ bảng Teletext",
+    "description": "Use a literal text grid with a single reserved header row and a mustard accent.",
+    "directory": "temps/captions-teletext-block",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "235": {
+    "name": "Arcade Dialogue",
+    "name_vi": "Hộp thoại máy game",
+    "description": "Frame the speaker and text in a pixel-inspired double border with stable line widths.",
+    "directory": "temps/captions-arcade-dialogue",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "236": {
+    "name": "Film Ticket",
+    "name_vi": "Vé phim kiểu cũ",
+    "description": "Use a centered ticket with edge perforations and one warm ink color for the transcript.",
+    "directory": "temps/captions-film-ticket",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "237": {
+    "name": "Terminal Green",
+    "name_vi": "Phụ đề terminal xanh",
+    "description": "Use a steady low-intensity signal dot and a monospaced log. Type only the decorative label.",
+    "directory": "temps/captions-terminal-green",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "238": {
+    "name": "Retro Broadcast",
+    "name_vi": "Dải truyền hình cổ",
+    "description": "Use a plum broadcast band with an ochre upper stripe and square ends.",
+    "directory": "temps/captions-retro-broadcast",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "239": {
+    "name": "Newsreel Slate",
+    "name_vi": "Bảng chữ thời sự xưa",
+    "description": "Use a monochrome intertitle plate with paper whitespace around the spoken cue.",
+    "directory": "temps/captions-newsreel-slate",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "240": {
+    "name": "Film Noir Quote",
+    "name_vi": "Trích dẫn phim noir",
+    "description": "Frame a spoken quote with a restrained brass glyph and keep the noir shadow behind it.",
+    "directory": "temps/captions-film-noir-quote",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "241": {
+    "name": "Cassette Label",
+    "name_vi": "Nhãn băng cassette",
+    "description": "Place label-style rules beside the text and a clipped corner below the line.",
+    "directory": "temps/captions-cassette-label",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "242": {
+    "name": "Cream Poster",
+    "name_vi": "Chữ poster kem",
+    "description": "Use warm ink and a sturdy sticker edge with an offset print shadow.",
+    "directory": "temps/captions-cream-poster",
+    "category": "captions",
+    "collection": "retro",
+    "technique": [
+      "dom"
+    ]
+  },
+  "243": {
+    "name": "Slide Tab",
+    "name_vi": "Thẻ chữ trượt nhẹ",
+    "description": "Translate the caption a short distance from its start edge and settle into the same position.",
+    "directory": "temps/captions-slide-tab",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "244": {
+    "name": "Soft Rise",
+    "name_vi": "Chữ nâng lên nhẹ",
+    "description": "Move the plate up through a small distance at cue start. Keep the text aligned inside it.",
+    "directory": "temps/captions-rise-soft",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "245": {
+    "name": "Ink Wipe",
+    "name_vi": "Mảng mực quét",
+    "description": "Wipe the supporting color banner in from the lead edge while the caption remains legible.",
+    "directory": "temps/captions-ink-wipe",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "246": {
+    "name": "Rail Fill",
+    "name_vi": "Thanh tiến độ câu",
+    "description": "Draw a thin bar whose length follows the cue's elapsed local ticks.",
+    "directory": "temps/captions-rail-fill",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "247": {
+    "name": "Soft Settle",
+    "name_vi": "Thẻ lắng nhẹ",
+    "description": "Settle the paper card with a shallow scale curve and keep its edges fully visible.",
+    "directory": "temps/captions-soft-settle",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "248": {
+    "name": "Micro Bounce",
+    "name_vi": "Chữ nảy nhẹ",
+    "description": "Use a restrained one-step overshoot at cue start and hold the final size.",
+    "directory": "temps/captions-micro-bounce",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "249": {
+    "name": "Mask Open",
+    "name_vi": "Khung mở bằng mask",
+    "description": "Reveal the border from its upper edge while the actual words remain visible from the first tick.",
+    "directory": "temps/captions-mask-open",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "250": {
+    "name": "Shadow Converge",
+    "name_vi": "Bóng chữ hội tụ",
+    "description": "Move the offset shadow into its final distance while keeping the text panel stationary.",
+    "directory": "temps/captions-shadow-converge",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "251": {
+    "name": "Paired Fade",
+    "name_vi": "Hai lớp mờ dần",
+    "description": "Introduce two aligned language tracks in a fixed panel. Keep both legible as the plate settles.",
+    "directory": "temps/captions-paired-fade",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
+  },
+  "252": {
+    "name": "Pulse Underline",
+    "name_vi": "Gạch nhấn theo nhịp",
+    "description": "Draw a short underline from the first tick for the chosen keyword only. Hold its shape until the cue ends.",
+    "directory": "temps/captions-pulse-underline",
+    "category": "captions",
+    "collection": "motion",
+    "technique": [
+      "dom"
+    ]
   }
 }

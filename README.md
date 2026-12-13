@@ -2,9 +2,9 @@
 
 Source for the `sframe.captions` plugin. The public repository is `2noScript/sframe-plugin-captions`. The manifest uses the `captions_pack` contract. Each template bundles a style guide and a 640 × 360 WebP thumbnail.
 
-| ID | Template |
-| --- | --- |
-| `150` | [Clean Captions](temps/captions-clean/guidance.md) |
+Browse all 103 templates in the [gallery](GALLERY.md). Use the three-digit ID from the gallery or SFrame Library.
+
+The root `catalog.json` maps each ID to a directory under `temps/`.
 
 Each guide explains layout, type, timing, and motion for the style. SFrame uses its existing caption cues and Text Clip schema when creating editable subtitles.
 
