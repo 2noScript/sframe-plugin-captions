@@ -1,0 +1,17 @@
+{
+  "manifest_version": 1,
+  "id": "sframe.captions",
+  "name": "SFrame Caption Templates",
+  "description": "Caption style guides and 16:9 thumbnails.",
+  "version": "1.0.0",
+  "kind": "captions_pack",
+  "api_version": 1,
+  "repository": "https://github.com/2noScript/sframe-plugin-captions",
+  "license": "LicenseRef-SFrame",
+  "author": {
+    "name": "2noScript",
+    "github": "2noScript",
+    "avatar_url": "https://github.com/2noScript.png"
+  },
+  "catalog": "catalog.json"
+}
