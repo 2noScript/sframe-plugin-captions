@@ -12,7 +12,7 @@ name_vi: "Nhãn thoại radio"
 description: "Put the supplied call sign in a grid header. Keep the spoken words visible at once."
 ---
 
-[Use this guide in an SFrame Comp](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
+[Use this guide in an SFrame Comp](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
 
 ## 1. Intent
 
@@ -49,7 +49,7 @@ Reveal the decorative label over up to 180 ms. Present the spoken transcript at 
 
 ## 8. Implementation
 
-Resolve speaker ID to label and accent once; update the text and label together at the requested tick. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
+Resolve speaker ID to label and accent once; update the text and label together at the requested tick. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
 
 ## 9. Sound
 

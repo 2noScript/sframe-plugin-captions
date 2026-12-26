@@ -12,7 +12,7 @@ name_vi: "Phụ đề kèm âm thanh"
 description: "Distinguish an authored bracketed sound label from spoken text using a smaller separate line."
 ---
 
-[Use this guide in an SFrame Comp](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
+[Use this guide in an SFrame Comp](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
 
 ## 1. Intent
 
@@ -49,7 +49,7 @@ Switch the text directly at cue boundaries. Use a stable silhouette and avoid id
 
 ## 8. Implementation
 
-Keep sound labels in a separate element from speech and derive the visible set from local cue ticks. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
+Keep sound labels in a separate element from speech and derive the visible set from local cue ticks. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
 
 ## 9. Sound
 

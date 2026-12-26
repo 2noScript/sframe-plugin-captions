@@ -12,7 +12,7 @@ name_vi: "Chữ sử thi"
 description: "Use two thin brass rules around a broad title-width cue. Preserve all original casing in the transcript."
 ---
 
-[Use this guide in an SFrame Comp](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
+[Use this guide in an SFrame Comp](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
 
 ## 1. Intent
 
@@ -49,7 +49,7 @@ Lift the backing by up to 1.2% of the shorter edge over 170 ms. Keep the initial
 
 ## 8. Implementation
 
-Select the current phrase by its local ticks and set its text content. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
+Select the current phrase by its local ticks and set its text content. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
 
 ## 9. Sound
 

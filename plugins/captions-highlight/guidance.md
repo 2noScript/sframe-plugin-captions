@@ -11,7 +11,7 @@ name_vi: "Phụ đề tô sáng từng từ"
 description: "Tô sáng từ đang đọc dựa vào timestamp thực của từng từ."
 ---
 
-[Use this guide in an SFrame Comp](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md)
+[Use this guide in an SFrame Comp](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md)
 
 ## 1. Intent
 
@@ -52,7 +52,7 @@ Switch the chip instantly at a word's start tick and clear it at that word's end
 
 Create a span per timed token when the active phrase changes. At every requested tick, compute which word interval is active and update the corresponding class. Derive the entire visible state when seeking directly into the middle of a phrase.
 
-Follow the [Comp font guidance](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before using a custom font file.
+Follow the [Comp font guidance](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before using a custom font file.
 
 ## 9. Sound
 

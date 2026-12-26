@@ -11,7 +11,7 @@ name_vi: "Phụ đề phân vai"
 description: "Phụ đề hội thoại kèm tên hoặc vai của người đang nói."
 ---
 
-[Use this guide in an SFrame Comp](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md)
+[Use this guide in an SFrame Comp](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md)
 
 ## 1. Intent
 
@@ -52,7 +52,7 @@ Keep the block anchored while speakers change. Show the new label and line in th
 
 Map speaker IDs to a name and optional accent before rendering. Use one DOM element for the label and one for the cue text. Derive both from active cues at the requested tick.
 
-Follow the [Comp font guidance](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before using a custom font file.
+Follow the [Comp font guidance](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before using a custom font file.
 
 ## 9. Sound
 

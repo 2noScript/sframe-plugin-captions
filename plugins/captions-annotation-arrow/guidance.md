@@ -12,7 +12,7 @@ name_vi: "Mũi tên chú thích"
 description: "Use a fixed pointer only when the brief specifies a pictured concept to identify."
 ---
 
-[Use this guide in an SFrame Comp](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
+[Use this guide in an SFrame Comp](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#combine-a-visual-template-with-subtitles)
 
 ## 1. Intent
 
@@ -49,7 +49,7 @@ Move the decoration inward up to 1.3% of the shorter edge over 150 ms. Hold a fi
 
 ## 8. Implementation
 
-Build spans from the original text and mark the supplied term by its range without moving surrounding words. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/2noScript/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
+Build spans from the original text and mark the supplied term by its range without moving surrounding words. Style the scoped elements in the Comp's `style.css`, set text via `textContent`, and compute each state inside `renderFrame({ timeTicks })`. Follow the [Comp font guidance](https://github.com/Script-Frame/sframe-plugin-system-skills/blob/main/plugins/sframe-comp/references/comp-style-guides.md#fonts-in-comp) before embedding a custom face.
 
 ## 9. Sound
 

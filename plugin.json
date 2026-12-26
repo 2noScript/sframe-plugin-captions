@@ -3,10 +3,10 @@
   "id": "sframe.captions",
   "name": "SFrame Caption Templates",
   "description": "Caption style guides and readable 16:9 thumbnails.",
-  "version": "1.1.2",
+  "version": "1.0.0",
   "kind": "captions_pack",
   "api_version": 1,
-  "repository": "https://github.com/2noScript/sframe-plugin-captions",
+  "repository": "https://github.com/Script-Frame/sframe-plugin-captions",
   "license": "LicenseRef-SFrame",
   "author": {
     "name": "2noScript",
@@ -17,6 +17,7 @@
   "items": [
     {
       "id": "150",
+      "name": "Clean Captions",
       "kind": "caption_template",
       "entry": "plugins/captions-clean/guidance.md",
       "preview": {
@@ -25,6 +26,7 @@
     },
     {
       "id": "151",
+      "name": "Word Highlight Captions",
       "kind": "caption_template",
       "entry": "plugins/captions-highlight/guidance.md",
       "preview": {
@@ -33,6 +35,7 @@
     },
     {
       "id": "152",
+      "name": "Speaker Captions",
       "kind": "caption_template",
       "entry": "plugins/captions-speaker/guidance.md",
       "preview": {
@@ -41,6 +44,7 @@
     },
     {
       "id": "153",
+      "name": "Archive Dateline",
       "kind": "caption_template",
       "entry": "plugins/captions-archive-dateline/guidance.md",
       "preview": {
@@ -49,6 +53,7 @@
     },
     {
       "id": "154",
+      "name": "Newsprint Ledger",
       "kind": "caption_template",
       "entry": "plugins/captions-newsprint-ledger/guidance.md",
       "preview": {
@@ -57,6 +62,7 @@
     },
     {
       "id": "155",
+      "name": "Film Reel Clock",
       "kind": "caption_template",
       "entry": "plugins/captions-film-reel-clock/guidance.md",
       "preview": {
@@ -65,6 +71,7 @@
     },
     {
       "id": "156",
+      "name": "Museum Card",
       "kind": "caption_template",
       "entry": "plugins/captions-museum-card/guidance.md",
       "preview": {
@@ -73,6 +80,7 @@
     },
     {
       "id": "157",
+      "name": "Witness on Record",
       "kind": "caption_template",
       "entry": "plugins/captions-witness-on-record/guidance.md",
       "preview": {
@@ -81,6 +89,7 @@
     },
     {
       "id": "158",
+      "name": "Map Margin",
       "kind": "caption_template",
       "entry": "plugins/captions-map-margin/guidance.md",
       "preview": {
@@ -89,6 +98,7 @@
     },
     {
       "id": "159",
+      "name": "Research Footnote",
       "kind": "caption_template",
       "entry": "plugins/captions-research-footnote/guidance.md",
       "preview": {
@@ -97,6 +107,7 @@
     },
     {
       "id": "160",
+      "name": "Field Log",
       "kind": "caption_template",
       "entry": "plugins/captions-field-log/guidance.md",
       "preview": {
@@ -105,6 +116,7 @@
     },
     {
       "id": "161",
+      "name": "Wire Report",
       "kind": "caption_template",
       "entry": "plugins/captions-wire-report/guidance.md",
       "preview": {
@@ -113,6 +125,7 @@
     },
     {
       "id": "162",
+      "name": "Oral History",
       "kind": "caption_template",
       "entry": "plugins/captions-oral-history/guidance.md",
       "preview": {
@@ -121,6 +134,7 @@
     },
     {
       "id": "163",
+      "name": "Midnight Matte",
       "kind": "caption_template",
       "entry": "plugins/captions-midnight-matte/guidance.md",
       "preview": {
@@ -129,6 +143,7 @@
     },
     {
       "id": "164",
+      "name": "Letterbox Line",
       "kind": "caption_template",
       "entry": "plugins/captions-letterbox-line/guidance.md",
       "preview": {
@@ -137,6 +152,7 @@
     },
     {
       "id": "165",
+      "name": "Golden Hour Veil",
       "kind": "caption_template",
       "entry": "plugins/captions-golden-hour-veil/guidance.md",
       "preview": {
@@ -145,6 +161,7 @@
     },
     {
       "id": "166",
+      "name": "Blue Hour",
       "kind": "caption_template",
       "entry": "plugins/captions-blue-hour/guidance.md",
       "preview": {
@@ -153,6 +170,7 @@
     },
     {
       "id": "167",
+      "name": "Quiet Noir",
       "kind": "caption_template",
       "entry": "plugins/captions-quiet-noir/guidance.md",
       "preview": {
@@ -161,6 +179,7 @@
     },
     {
       "id": "168",
+      "name": "Epic Small Caps",
       "kind": "caption_template",
       "entry": "plugins/captions-epic-smallcaps/guidance.md",
       "preview": {
@@ -169,6 +188,7 @@
     },
     {
       "id": "169",
+      "name": "Soft Focus",
       "kind": "caption_template",
       "entry": "plugins/captions-soft-focus/guidance.md",
       "preview": {
@@ -177,6 +197,7 @@
     },
     {
       "id": "170",
+      "name": "Silent Intertitle",
       "kind": "caption_template",
       "entry": "plugins/captions-silent-intertitle/guidance.md",
       "preview": {
@@ -185,6 +206,7 @@
     },
     {
       "id": "171",
+      "name": "Submerged Caption",
       "kind": "caption_template",
       "entry": "plugins/captions-submerged-caption/guidance.md",
       "preview": {
@@ -193,6 +215,7 @@
     },
     {
       "id": "172",
+      "name": "Desert Cinema",
       "kind": "caption_template",
       "entry": "plugins/captions-desert-cinema/guidance.md",
       "preview": {
@@ -201,6 +224,7 @@
     },
     {
       "id": "173",
+      "name": "Margin Annotation",
       "kind": "caption_template",
       "entry": "plugins/captions-margin-annotation/guidance.md",
       "preview": {
@@ -209,6 +233,7 @@
     },
     {
       "id": "174",
+      "name": "Museum Serif",
       "kind": "caption_template",
       "entry": "plugins/captions-museum-serif/guidance.md",
       "preview": {
@@ -217,6 +242,7 @@
     },
     {
       "id": "175",
+      "name": "Redline Edit",
       "kind": "caption_template",
       "entry": "plugins/captions-redline-edit/guidance.md",
       "preview": {
@@ -225,6 +251,7 @@
     },
     {
       "id": "176",
+      "name": "Column Break",
       "kind": "caption_template",
       "entry": "plugins/captions-column-break/guidance.md",
       "preview": {
@@ -233,6 +260,7 @@
     },
     {
       "id": "177",
+      "name": "Cream Index",
       "kind": "caption_template",
       "entry": "plugins/captions-cream-index/guidance.md",
       "preview": {
@@ -241,6 +269,7 @@
     },
     {
       "id": "178",
+      "name": "Ink Drop Cap",
       "kind": "caption_template",
       "entry": "plugins/captions-ink-dropcap/guidance.md",
       "preview": {
@@ -249,6 +278,7 @@
     },
     {
       "id": "179",
+      "name": "Magazine Quote",
       "kind": "caption_template",
       "entry": "plugins/captions-magazine-quote/guidance.md",
       "preview": {
@@ -257,6 +287,7 @@
     },
     {
       "id": "180",
+      "name": "Bracket Issue",
       "kind": "caption_template",
       "entry": "plugins/captions-bracket-issue/guidance.md",
       "preview": {
@@ -265,6 +296,7 @@
     },
     {
       "id": "181",
+      "name": "Torn Editorial",
       "kind": "caption_template",
       "entry": "plugins/captions-torn-editorial/guidance.md",
       "preview": {
@@ -273,6 +305,7 @@
     },
     {
       "id": "182",
+      "name": "White Space Spread",
       "kind": "caption_template",
       "entry": "plugins/captions-white-space-spread/guidance.md",
       "preview": {
@@ -281,6 +314,7 @@
     },
     {
       "id": "183",
+      "name": "Pop Caption",
       "kind": "caption_template",
       "entry": "plugins/captions-pop-caption/guidance.md",
       "preview": {
@@ -289,6 +323,7 @@
     },
     {
       "id": "184",
+      "name": "Mint Punch",
       "kind": "caption_template",
       "entry": "plugins/captions-mint-punch/guidance.md",
       "preview": {
@@ -297,6 +332,7 @@
     },
     {
       "id": "185",
+      "name": "Lilac Callout",
       "kind": "caption_template",
       "entry": "plugins/captions-lilac-callout/guidance.md",
       "preview": {
@@ -305,6 +341,7 @@
     },
     {
       "id": "186",
+      "name": "Creator Sticker",
       "kind": "caption_template",
       "entry": "plugins/captions-creator-sticker/guidance.md",
       "preview": {
@@ -313,6 +350,7 @@
     },
     {
       "id": "187",
+      "name": "Coral Stack",
       "kind": "caption_template",
       "entry": "plugins/captions-coral-stack/guidance.md",
       "preview": {
@@ -321,6 +359,7 @@
     },
     {
       "id": "188",
+      "name": "Cyan Live",
       "kind": "caption_template",
       "entry": "plugins/captions-cyan-live/guidance.md",
       "preview": {
@@ -329,6 +368,7 @@
     },
     {
       "id": "189",
+      "name": "Chalk Pop",
       "kind": "caption_template",
       "entry": "plugins/captions-chalk-pop/guidance.md",
       "preview": {
@@ -337,6 +377,7 @@
     },
     {
       "id": "190",
+      "name": "Peach Wave",
       "kind": "caption_template",
       "entry": "plugins/captions-peach-wave/guidance.md",
       "preview": {
@@ -345,6 +386,7 @@
     },
     {
       "id": "191",
+      "name": "Violet Ribbon",
       "kind": "caption_template",
       "entry": "plugins/captions-violet-ribbon/guidance.md",
       "preview": {
@@ -353,6 +395,7 @@
     },
     {
       "id": "192",
+      "name": "Punchline Card",
       "kind": "caption_template",
       "entry": "plugins/captions-punchline-card/guidance.md",
       "preview": {
@@ -361,6 +404,7 @@
     },
     {
       "id": "193",
+      "name": "Saffron Token",
       "kind": "caption_template",
       "entry": "plugins/captions-saffron-token/guidance.md",
       "preview": {
@@ -369,6 +413,7 @@
     },
     {
       "id": "194",
+      "name": "Emerald Trail",
       "kind": "caption_template",
       "entry": "plugins/captions-emerald-trail/guidance.md",
       "preview": {
@@ -377,6 +422,7 @@
     },
     {
       "id": "195",
+      "name": "Neon Underline",
       "kind": "caption_template",
       "entry": "plugins/captions-neon-underline/guidance.md",
       "preview": {
@@ -385,6 +431,7 @@
     },
     {
       "id": "196",
+      "name": "Ice Outline Word",
       "kind": "caption_template",
       "entry": "plugins/captions-ice-outline-word/guidance.md",
       "preview": {
@@ -393,6 +440,7 @@
     },
     {
       "id": "197",
+      "name": "Tempo Rail",
       "kind": "caption_template",
       "entry": "plugins/captions-tempo-rail/guidance.md",
       "preview": {
@@ -401,6 +449,7 @@
     },
     {
       "id": "198",
+      "name": "Ink Sweep",
       "kind": "caption_template",
       "entry": "plugins/captions-ink-sweep/guidance.md",
       "preview": {
@@ -409,6 +458,7 @@
     },
     {
       "id": "199",
+      "name": "Magenta Isolate",
       "kind": "caption_template",
       "entry": "plugins/captions-magenta-isolate/guidance.md",
       "preview": {
@@ -417,6 +467,7 @@
     },
     {
       "id": "200",
+      "name": "Dual Lyric Track",
       "kind": "caption_template",
       "entry": "plugins/captions-dual-lyric-track/guidance.md",
       "preview": {
@@ -425,6 +476,7 @@
     },
     {
       "id": "201",
+      "name": "Paper Karaoke",
       "kind": "caption_template",
       "entry": "plugins/captions-paper-karaoke/guidance.md",
       "preview": {
@@ -433,6 +485,7 @@
     },
     {
       "id": "202",
+      "name": "Bubble Beat",
       "kind": "caption_template",
       "entry": "plugins/captions-bubble-beat/guidance.md",
       "preview": {
@@ -441,6 +494,7 @@
     },
     {
       "id": "203",
+      "name": "Two Voice Lanes",
       "kind": "caption_template",
       "entry": "plugins/captions-two-voice-lanes/guidance.md",
       "preview": {
@@ -449,6 +503,7 @@
     },
     {
       "id": "204",
+      "name": "Radio Call Sign",
       "kind": "caption_template",
       "entry": "plugins/captions-radio-call-sign/guidance.md",
       "preview": {
@@ -457,6 +512,7 @@
     },
     {
       "id": "205",
+      "name": "Interview Lower Third",
       "kind": "caption_template",
       "entry": "plugins/captions-interview-lower-third/guidance.md",
       "preview": {
@@ -465,6 +521,7 @@
     },
     {
       "id": "206",
+      "name": "Stage Aside",
       "kind": "caption_template",
       "entry": "plugins/captions-stage-aside/guidance.md",
       "preview": {
@@ -473,6 +530,7 @@
     },
     {
       "id": "207",
+      "name": "Roundtable Tags",
       "kind": "caption_template",
       "entry": "plugins/captions-roundtable-tags/guidance.md",
       "preview": {
@@ -481,6 +539,7 @@
     },
     {
       "id": "208",
+      "name": "Offscreen Pointer",
       "kind": "caption_template",
       "entry": "plugins/captions-offscreen-pointer/guidance.md",
       "preview": {
@@ -489,6 +548,7 @@
     },
     {
       "id": "209",
+      "name": "Court Transcript",
       "kind": "caption_template",
       "entry": "plugins/captions-court-transcript/guidance.md",
       "preview": {
@@ -497,6 +557,7 @@
     },
     {
       "id": "210",
+      "name": "Character Card",
       "kind": "caption_template",
       "entry": "plugins/captions-character-card/guidance.md",
       "preview": {
@@ -505,6 +566,7 @@
     },
     {
       "id": "211",
+      "name": "Talk Show Duo",
       "kind": "caption_template",
       "entry": "plugins/captions-talk-show-duo/guidance.md",
       "preview": {
@@ -513,6 +575,7 @@
     },
     {
       "id": "212",
+      "name": "Side Note Dialogue",
       "kind": "caption_template",
       "entry": "plugins/captions-side-note-dialogue/guidance.md",
       "preview": {
@@ -521,6 +584,7 @@
     },
     {
       "id": "213",
+      "name": "Definition Strip",
       "kind": "caption_template",
       "entry": "plugins/captions-definition-strip/guidance.md",
       "preview": {
@@ -529,6 +593,7 @@
     },
     {
       "id": "214",
+      "name": "Lab Note",
       "kind": "caption_template",
       "entry": "plugins/captions-lab-note/guidance.md",
       "preview": {
@@ -537,6 +602,7 @@
     },
     {
       "id": "215",
+      "name": "Formula Caption",
       "kind": "caption_template",
       "entry": "plugins/captions-formula-caption/guidance.md",
       "preview": {
@@ -545,6 +611,7 @@
     },
     {
       "id": "216",
+      "name": "Language Gloss",
       "kind": "caption_template",
       "entry": "plugins/captions-language-gloss/guidance.md",
       "preview": {
@@ -553,6 +620,7 @@
     },
     {
       "id": "217",
+      "name": "Teacher Highlight",
       "kind": "caption_template",
       "entry": "plugins/captions-teacher-highlight/guidance.md",
       "preview": {
@@ -561,6 +629,7 @@
     },
     {
       "id": "218",
+      "name": "Step Marker",
       "kind": "caption_template",
       "entry": "plugins/captions-step-marker/guidance.md",
       "preview": {
@@ -569,6 +638,7 @@
     },
     {
       "id": "219",
+      "name": "Chalkboard Lesson",
       "kind": "caption_template",
       "entry": "plugins/captions-chalkboard-lesson/guidance.md",
       "preview": {
@@ -577,6 +647,7 @@
     },
     {
       "id": "220",
+      "name": "Annotation Arrow",
       "kind": "caption_template",
       "entry": "plugins/captions-annotation-arrow/guidance.md",
       "preview": {
@@ -585,6 +656,7 @@
     },
     {
       "id": "221",
+      "name": "Quiz Reveal",
       "kind": "caption_template",
       "entry": "plugins/captions-quiz-reveal/guidance.md",
       "preview": {
@@ -593,6 +665,7 @@
     },
     {
       "id": "222",
+      "name": "Diagram Key",
       "kind": "caption_template",
       "entry": "plugins/captions-diagram-key/guidance.md",
       "preview": {
@@ -601,6 +674,7 @@
     },
     {
       "id": "223",
+      "name": "High Contrast White",
       "kind": "caption_template",
       "entry": "plugins/captions-high-contrast-white/guidance.md",
       "preview": {
@@ -609,6 +683,7 @@
     },
     {
       "id": "224",
+      "name": "High Contrast Yellow",
       "kind": "caption_template",
       "entry": "plugins/captions-high-contrast-yellow/guidance.md",
       "preview": {
@@ -617,6 +692,7 @@
     },
     {
       "id": "225",
+      "name": "Large Print",
       "kind": "caption_template",
       "entry": "plugins/captions-large-print/guidance.md",
       "preview": {
@@ -625,6 +701,7 @@
     },
     {
       "id": "226",
+      "name": "Clear Top Band",
       "kind": "caption_template",
       "entry": "plugins/captions-clear-top-band/guidance.md",
       "preview": {
@@ -633,6 +710,7 @@
     },
     {
       "id": "227",
+      "name": "Low Motion Card",
       "kind": "caption_template",
       "entry": "plugins/captions-low-motion-card/guidance.md",
       "preview": {
@@ -641,6 +719,7 @@
     },
     {
       "id": "228",
+      "name": "Closed Caption Effects",
       "kind": "caption_template",
       "entry": "plugins/captions-closed-caption-effects/guidance.md",
       "preview": {
@@ -649,6 +728,7 @@
     },
     {
       "id": "229",
+      "name": "Described Speaker",
       "kind": "caption_template",
       "entry": "plugins/captions-described-speaker/guidance.md",
       "preview": {
@@ -657,6 +737,7 @@
     },
     {
       "id": "230",
+      "name": "Two Language Access",
       "kind": "caption_template",
       "entry": "plugins/captions-two-language-access/guidance.md",
       "preview": {
@@ -665,6 +746,7 @@
     },
     {
       "id": "231",
+      "name": "Busy Footage Stroke",
       "kind": "caption_template",
       "entry": "plugins/captions-busy-footage-stroke/guidance.md",
       "preview": {
@@ -673,6 +755,7 @@
     },
     {
       "id": "232",
+      "name": "Quiet Gap Caption",
       "kind": "caption_template",
       "entry": "plugins/captions-quiet-gap-caption/guidance.md",
       "preview": {
@@ -681,6 +764,7 @@
     },
     {
       "id": "233",
+      "name": "VHS Tracking",
       "kind": "caption_template",
       "entry": "plugins/captions-vhs-tracking/guidance.md",
       "preview": {
@@ -689,6 +773,7 @@
     },
     {
       "id": "234",
+      "name": "Teletext Block",
       "kind": "caption_template",
       "entry": "plugins/captions-teletext-block/guidance.md",
       "preview": {
@@ -697,6 +782,7 @@
     },
     {
       "id": "235",
+      "name": "Arcade Dialogue",
       "kind": "caption_template",
       "entry": "plugins/captions-arcade-dialogue/guidance.md",
       "preview": {
@@ -705,6 +791,7 @@
     },
     {
       "id": "236",
+      "name": "Film Ticket",
       "kind": "caption_template",
       "entry": "plugins/captions-film-ticket/guidance.md",
       "preview": {
@@ -713,6 +800,7 @@
     },
     {
       "id": "237",
+      "name": "Terminal Green",
       "kind": "caption_template",
       "entry": "plugins/captions-terminal-green/guidance.md",
       "preview": {
@@ -721,6 +809,7 @@
     },
     {
       "id": "238",
+      "name": "Retro Broadcast",
       "kind": "caption_template",
       "entry": "plugins/captions-retro-broadcast/guidance.md",
       "preview": {
@@ -729,6 +818,7 @@
     },
     {
       "id": "239",
+      "name": "Newsreel Slate",
       "kind": "caption_template",
       "entry": "plugins/captions-newsreel-slate/guidance.md",
       "preview": {
@@ -737,6 +827,7 @@
     },
     {
       "id": "240",
+      "name": "Film Noir Quote",
       "kind": "caption_template",
       "entry": "plugins/captions-film-noir-quote/guidance.md",
       "preview": {
@@ -745,6 +836,7 @@
     },
     {
       "id": "241",
+      "name": "Cassette Label",
       "kind": "caption_template",
       "entry": "plugins/captions-cassette-label/guidance.md",
       "preview": {
@@ -753,6 +845,7 @@
     },
     {
       "id": "242",
+      "name": "Cream Poster",
       "kind": "caption_template",
       "entry": "plugins/captions-cream-poster/guidance.md",
       "preview": {
@@ -761,6 +854,7 @@
     },
     {
       "id": "243",
+      "name": "Slide Tab",
       "kind": "caption_template",
       "entry": "plugins/captions-slide-tab/guidance.md",
       "preview": {
@@ -769,6 +863,7 @@
     },
     {
       "id": "244",
+      "name": "Soft Rise",
       "kind": "caption_template",
       "entry": "plugins/captions-rise-soft/guidance.md",
       "preview": {
@@ -777,6 +872,7 @@
     },
     {
       "id": "245",
+      "name": "Ink Wipe",
       "kind": "caption_template",
       "entry": "plugins/captions-ink-wipe/guidance.md",
       "preview": {
@@ -785,6 +881,7 @@
     },
     {
       "id": "246",
+      "name": "Rail Fill",
       "kind": "caption_template",
       "entry": "plugins/captions-rail-fill/guidance.md",
       "preview": {
@@ -793,6 +890,7 @@
     },
     {
       "id": "247",
+      "name": "Soft Settle",
       "kind": "caption_template",
       "entry": "plugins/captions-soft-settle/guidance.md",
       "preview": {
@@ -801,6 +899,7 @@
     },
     {
       "id": "248",
+      "name": "Micro Bounce",
       "kind": "caption_template",
       "entry": "plugins/captions-micro-bounce/guidance.md",
       "preview": {
@@ -809,6 +908,7 @@
     },
     {
       "id": "249",
+      "name": "Mask Open",
       "kind": "caption_template",
       "entry": "plugins/captions-mask-open/guidance.md",
       "preview": {
@@ -817,6 +917,7 @@
     },
     {
       "id": "250",
+      "name": "Shadow Converge",
       "kind": "caption_template",
       "entry": "plugins/captions-shadow-converge/guidance.md",
       "preview": {
@@ -825,6 +926,7 @@
     },
     {
       "id": "251",
+      "name": "Paired Fade",
       "kind": "caption_template",
       "entry": "plugins/captions-paired-fade/guidance.md",
       "preview": {
@@ -833,6 +935,7 @@
     },
     {
       "id": "252",
+      "name": "Pulse Underline",
       "kind": "caption_template",
       "entry": "plugins/captions-pulse-underline/guidance.md",
       "preview": {
