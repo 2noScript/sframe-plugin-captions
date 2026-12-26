@@ -1,9 +1,9 @@
 {
-  "manifest_version": 1,
+  "manifest_version": 2,
   "id": "sframe.captions",
   "name": "SFrame Caption Templates",
   "description": "Caption style guides and readable 16:9 thumbnails.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "kind": "captions_pack",
   "api_version": 1,
   "repository": "https://github.com/2noScript/sframe-plugin-captions",
@@ -13,5 +13,831 @@
     "github": "2noScript",
     "avatar_url": "https://github.com/2noScript.png"
   },
-  "catalog": "catalog.json"
+  "requires": [],
+  "items": [
+    {
+      "id": "150",
+      "kind": "caption_template",
+      "entry": "plugins/captions-clean/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "151",
+      "kind": "caption_template",
+      "entry": "plugins/captions-highlight/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "152",
+      "kind": "caption_template",
+      "entry": "plugins/captions-speaker/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "153",
+      "kind": "caption_template",
+      "entry": "plugins/captions-archive-dateline/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "154",
+      "kind": "caption_template",
+      "entry": "plugins/captions-newsprint-ledger/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "155",
+      "kind": "caption_template",
+      "entry": "plugins/captions-film-reel-clock/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "156",
+      "kind": "caption_template",
+      "entry": "plugins/captions-museum-card/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "157",
+      "kind": "caption_template",
+      "entry": "plugins/captions-witness-on-record/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "158",
+      "kind": "caption_template",
+      "entry": "plugins/captions-map-margin/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "159",
+      "kind": "caption_template",
+      "entry": "plugins/captions-research-footnote/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "160",
+      "kind": "caption_template",
+      "entry": "plugins/captions-field-log/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "161",
+      "kind": "caption_template",
+      "entry": "plugins/captions-wire-report/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "162",
+      "kind": "caption_template",
+      "entry": "plugins/captions-oral-history/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "163",
+      "kind": "caption_template",
+      "entry": "plugins/captions-midnight-matte/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "164",
+      "kind": "caption_template",
+      "entry": "plugins/captions-letterbox-line/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "165",
+      "kind": "caption_template",
+      "entry": "plugins/captions-golden-hour-veil/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "166",
+      "kind": "caption_template",
+      "entry": "plugins/captions-blue-hour/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "167",
+      "kind": "caption_template",
+      "entry": "plugins/captions-quiet-noir/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "168",
+      "kind": "caption_template",
+      "entry": "plugins/captions-epic-smallcaps/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "169",
+      "kind": "caption_template",
+      "entry": "plugins/captions-soft-focus/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "170",
+      "kind": "caption_template",
+      "entry": "plugins/captions-silent-intertitle/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "171",
+      "kind": "caption_template",
+      "entry": "plugins/captions-submerged-caption/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "172",
+      "kind": "caption_template",
+      "entry": "plugins/captions-desert-cinema/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "173",
+      "kind": "caption_template",
+      "entry": "plugins/captions-margin-annotation/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "174",
+      "kind": "caption_template",
+      "entry": "plugins/captions-museum-serif/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "175",
+      "kind": "caption_template",
+      "entry": "plugins/captions-redline-edit/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "176",
+      "kind": "caption_template",
+      "entry": "plugins/captions-column-break/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "177",
+      "kind": "caption_template",
+      "entry": "plugins/captions-cream-index/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "178",
+      "kind": "caption_template",
+      "entry": "plugins/captions-ink-dropcap/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "179",
+      "kind": "caption_template",
+      "entry": "plugins/captions-magazine-quote/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "180",
+      "kind": "caption_template",
+      "entry": "plugins/captions-bracket-issue/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "181",
+      "kind": "caption_template",
+      "entry": "plugins/captions-torn-editorial/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "182",
+      "kind": "caption_template",
+      "entry": "plugins/captions-white-space-spread/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "183",
+      "kind": "caption_template",
+      "entry": "plugins/captions-pop-caption/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "184",
+      "kind": "caption_template",
+      "entry": "plugins/captions-mint-punch/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "185",
+      "kind": "caption_template",
+      "entry": "plugins/captions-lilac-callout/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "186",
+      "kind": "caption_template",
+      "entry": "plugins/captions-creator-sticker/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "187",
+      "kind": "caption_template",
+      "entry": "plugins/captions-coral-stack/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "188",
+      "kind": "caption_template",
+      "entry": "plugins/captions-cyan-live/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "189",
+      "kind": "caption_template",
+      "entry": "plugins/captions-chalk-pop/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "190",
+      "kind": "caption_template",
+      "entry": "plugins/captions-peach-wave/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "191",
+      "kind": "caption_template",
+      "entry": "plugins/captions-violet-ribbon/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "192",
+      "kind": "caption_template",
+      "entry": "plugins/captions-punchline-card/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "193",
+      "kind": "caption_template",
+      "entry": "plugins/captions-saffron-token/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "194",
+      "kind": "caption_template",
+      "entry": "plugins/captions-emerald-trail/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "195",
+      "kind": "caption_template",
+      "entry": "plugins/captions-neon-underline/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "196",
+      "kind": "caption_template",
+      "entry": "plugins/captions-ice-outline-word/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "197",
+      "kind": "caption_template",
+      "entry": "plugins/captions-tempo-rail/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "198",
+      "kind": "caption_template",
+      "entry": "plugins/captions-ink-sweep/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "199",
+      "kind": "caption_template",
+      "entry": "plugins/captions-magenta-isolate/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "200",
+      "kind": "caption_template",
+      "entry": "plugins/captions-dual-lyric-track/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "201",
+      "kind": "caption_template",
+      "entry": "plugins/captions-paper-karaoke/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "202",
+      "kind": "caption_template",
+      "entry": "plugins/captions-bubble-beat/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "203",
+      "kind": "caption_template",
+      "entry": "plugins/captions-two-voice-lanes/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "204",
+      "kind": "caption_template",
+      "entry": "plugins/captions-radio-call-sign/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "205",
+      "kind": "caption_template",
+      "entry": "plugins/captions-interview-lower-third/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "206",
+      "kind": "caption_template",
+      "entry": "plugins/captions-stage-aside/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "207",
+      "kind": "caption_template",
+      "entry": "plugins/captions-roundtable-tags/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "208",
+      "kind": "caption_template",
+      "entry": "plugins/captions-offscreen-pointer/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "209",
+      "kind": "caption_template",
+      "entry": "plugins/captions-court-transcript/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "210",
+      "kind": "caption_template",
+      "entry": "plugins/captions-character-card/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "211",
+      "kind": "caption_template",
+      "entry": "plugins/captions-talk-show-duo/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "212",
+      "kind": "caption_template",
+      "entry": "plugins/captions-side-note-dialogue/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "213",
+      "kind": "caption_template",
+      "entry": "plugins/captions-definition-strip/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "214",
+      "kind": "caption_template",
+      "entry": "plugins/captions-lab-note/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "215",
+      "kind": "caption_template",
+      "entry": "plugins/captions-formula-caption/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "216",
+      "kind": "caption_template",
+      "entry": "plugins/captions-language-gloss/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "217",
+      "kind": "caption_template",
+      "entry": "plugins/captions-teacher-highlight/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "218",
+      "kind": "caption_template",
+      "entry": "plugins/captions-step-marker/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "219",
+      "kind": "caption_template",
+      "entry": "plugins/captions-chalkboard-lesson/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "220",
+      "kind": "caption_template",
+      "entry": "plugins/captions-annotation-arrow/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "221",
+      "kind": "caption_template",
+      "entry": "plugins/captions-quiz-reveal/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "222",
+      "kind": "caption_template",
+      "entry": "plugins/captions-diagram-key/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "223",
+      "kind": "caption_template",
+      "entry": "plugins/captions-high-contrast-white/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "224",
+      "kind": "caption_template",
+      "entry": "plugins/captions-high-contrast-yellow/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "225",
+      "kind": "caption_template",
+      "entry": "plugins/captions-large-print/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "226",
+      "kind": "caption_template",
+      "entry": "plugins/captions-clear-top-band/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "227",
+      "kind": "caption_template",
+      "entry": "plugins/captions-low-motion-card/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "228",
+      "kind": "caption_template",
+      "entry": "plugins/captions-closed-caption-effects/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "229",
+      "kind": "caption_template",
+      "entry": "plugins/captions-described-speaker/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "230",
+      "kind": "caption_template",
+      "entry": "plugins/captions-two-language-access/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "231",
+      "kind": "caption_template",
+      "entry": "plugins/captions-busy-footage-stroke/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "232",
+      "kind": "caption_template",
+      "entry": "plugins/captions-quiet-gap-caption/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "233",
+      "kind": "caption_template",
+      "entry": "plugins/captions-vhs-tracking/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "234",
+      "kind": "caption_template",
+      "entry": "plugins/captions-teletext-block/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "235",
+      "kind": "caption_template",
+      "entry": "plugins/captions-arcade-dialogue/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "236",
+      "kind": "caption_template",
+      "entry": "plugins/captions-film-ticket/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "237",
+      "kind": "caption_template",
+      "entry": "plugins/captions-terminal-green/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "238",
+      "kind": "caption_template",
+      "entry": "plugins/captions-retro-broadcast/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "239",
+      "kind": "caption_template",
+      "entry": "plugins/captions-newsreel-slate/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "240",
+      "kind": "caption_template",
+      "entry": "plugins/captions-film-noir-quote/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "241",
+      "kind": "caption_template",
+      "entry": "plugins/captions-cassette-label/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "242",
+      "kind": "caption_template",
+      "entry": "plugins/captions-cream-poster/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "243",
+      "kind": "caption_template",
+      "entry": "plugins/captions-slide-tab/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "244",
+      "kind": "caption_template",
+      "entry": "plugins/captions-rise-soft/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "245",
+      "kind": "caption_template",
+      "entry": "plugins/captions-ink-wipe/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "246",
+      "kind": "caption_template",
+      "entry": "plugins/captions-rail-fill/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "247",
+      "kind": "caption_template",
+      "entry": "plugins/captions-soft-settle/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "248",
+      "kind": "caption_template",
+      "entry": "plugins/captions-micro-bounce/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "249",
+      "kind": "caption_template",
+      "entry": "plugins/captions-mask-open/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "250",
+      "kind": "caption_template",
+      "entry": "plugins/captions-shadow-converge/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "251",
+      "kind": "caption_template",
+      "entry": "plugins/captions-paired-fade/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    },
+    {
+      "id": "252",
+      "kind": "caption_template",
+      "entry": "plugins/captions-pulse-underline/guidance.md",
+      "preview": {
+        "thumbnail": "thumb.webp"
+      }
+    }
+  ]
 }

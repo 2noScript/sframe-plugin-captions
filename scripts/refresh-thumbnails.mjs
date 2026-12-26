@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url"
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..")
 const originals = join(root, "scripts", "source-thumbs")
-const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"))
+const { items } = JSON.parse(readFileSync(join(root, "plugin.json"), "utf8"))
 
 function row(guide, name) {
   return guide.split("\n").find((line) => line.startsWith(`| ${name} |`)) ?? ""
@@ -56,7 +56,7 @@ function svgFor(entry, guide, background) {
       ? `<rect y="112" width="640" height="140" fill="${background}" opacity=".82"/>`
       : `<rect y="205" width="640" height="155" fill="url(#bottomFade)"/>`
   let caption
-  if (entry.name === "Word Highlight Captions") {
+  if (entry.id === "151") {
     const inactive = color(guide, "Inactive word", "#F1F4F8")
     const chip = row(guide, "Active word").match(/#[0-9a-fA-F]{6}/g) ?? ["#18160D", "#F9D85F"]
     const plate = color(guide, "Phrase plate", "#111827")
@@ -65,7 +65,7 @@ function svgFor(entry, guide, background) {
       <rect x="230" y="261" width="96" height="52" fill="${chip[1]}"/>
       <text x="236" y="302" fill="${chip[0]}" font-family="Verdana" font-size="42" font-weight="700">đầu</text>
       <text x="342" y="302" fill="${inactive}" font-family="Verdana" font-size="42" font-weight="700">từ đây.</text>`
-  } else if (entry.name === "Speaker Captions") {
+  } else if (entry.id === "152") {
     const panel = color(guide, "Caption panel", "#17212B")
     caption = `<rect x="38" y="241" width="270" height="92" fill="${panel}"/><rect x="332" y="241" width="270" height="92" fill="${panel}"/>
       <rect x="38" y="241" width="6" height="92" fill="#80DFC3"/><rect x="332" y="241" width="6" height="92" fill="#A7C7FF"/>
@@ -74,12 +74,12 @@ function svgFor(entry, guide, background) {
       <text x="54" y="311" fill="${speech}" font-family="Verdana" font-size="29" font-weight="700">Mình đi thôi.</text>
       <text x="348" y="311" fill="${speech}" font-family="Verdana" font-size="29" font-weight="700">Đi cùng nhé.</text>`
   } else {
-    const label = entry.name === "Archive Dateline"
+    const label = entry.id === "153"
       ? `<text x="${x + 25}" y="${y + 24}" fill="${accent}" font-family="Courier New" font-size="17" font-weight="700">HÀ NỘI · 1986</text>` : ""
     const textX = /quotation glyph|bracket|status dot/i.test(backingRow) ? x + 63 : x + 23
-    const textY = entry.name === "Archive Dateline" ? y + 69 : y + 59
-    const fontSize = entry.name === "Archive Dateline" ? 39 : family === "Courier New" ? 41 : 43
-    const sample = entry.name === "Clean Captions" ? "Mình đi thôi." : "Giữ nhịp câu."
+    const textY = entry.id === "153" ? y + 69 : y + 59
+    const fontSize = entry.id === "153" ? 39 : family === "Courier New" ? 41 : 43
+    const sample = entry.id === "150" ? "Mình đi thôi." : "Giữ nhịp câu."
     const opacity = /outlined text|without.*plate/i.test(backingRow) ? ".75" : ".98"
     const radius = /rounded|bubble|pill|glow/i.test(backingRow) ? 14 : 3
     caption = `<rect x="${x}" y="${y}" width="430" height="86" rx="${radius}" fill="${backing}" opacity="${opacity}"/>
@@ -98,10 +98,10 @@ mkdirSync(originals, { recursive: true })
 const work = join(tmpdir(), `sframe-caption-thumbnails-${process.pid}`)
 mkdirSync(work)
 try {
-  for (const entry of Object.values(catalog)) {
-    const directory = join(root, entry.directory)
+  for (const entry of items) {
+    const directory = dirname(join(root, entry.entry))
     const destination = join(directory, "thumb.webp")
-    const source = join(originals, `${entry.directory.split("/").at(-1)}.webp`)
+    const source = join(originals, `${entry.entry.split("/")[1]}.webp`)
     if (!existsSync(source)) copyFileSync(destination, source)
     const guide = readFileSync(join(directory, "guidance.md"), "utf8")
     const background = `#${execFileSync("magick", [source, "-format", "%[hex:p{10,320}]", "info:"], { encoding: "utf8" }).trim()}`
@@ -114,4 +114,4 @@ try {
 } finally {
   rmSync(work, { recursive: true, force: true })
 }
-console.log(`Refreshed ${Object.keys(catalog).length} full-frame caption thumbnails at 640 x 360.`)
+console.log(`Refreshed ${items.length} full-frame caption thumbnails at 640 x 360.`)
