@@ -4,7 +4,11 @@ Caption styles with previews and styling guides for SFrame.
 
 ## Install
 
-In **Settings → Plugins**, add [this repository](https://github.com/Script-Frame/sframe-plugin-captions) and select **Download**.
+```text
+https://github.com/Script-Frame/sframe-plugin-captions
+```
+
+Paste this URL into **Settings → Plugins → Add plugin**, then select **Download**.
 
 ## Usage
 
