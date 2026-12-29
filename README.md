@@ -8,11 +8,11 @@ Caption styles with previews and styling guides for SFrame.
 https://github.com/Script-Frame/sframe-plugin-captions
 ```
 
-Paste this URL into **Settings → Plugins → Add plugin**, then select **Download**.
+Enable **SFrame Caption Templates** in **Settings → Plugins → Built-in**. If it is missing, use **Add plugin** with the URL above.
 
 ## Usage
 
-Open **Library → Templates → Captions** and choose a style from the [gallery](GALLERY.md).
+Open **Library → Templates → Captions** and download a style from the [gallery](GALLERY.md).
 
 ## Links
 

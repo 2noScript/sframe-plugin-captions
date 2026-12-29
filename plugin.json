@@ -3,7 +3,7 @@
   "id": "sframe.captions",
   "name": "SFrame Caption Templates",
   "description": "Caption style guides and readable 16:9 thumbnails.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "kind": "captions_pack",
   "api_version": 1,
   "repository": "https://github.com/Script-Frame/sframe-plugin-captions",
