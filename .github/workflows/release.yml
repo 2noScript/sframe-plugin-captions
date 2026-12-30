@@ -1,16 +1,15 @@
-name: Release template pack
+name: Release plugin
 
 on:
   push:
     branches: [main]
     paths: [plugin.json]
-    tags: ['v*']
 
 permissions:
   contents: write
 
 concurrency:
-  group: template-pack-release
+  group: release-${{ github.sha }}
   cancel-in-progress: false
 
 jobs:
